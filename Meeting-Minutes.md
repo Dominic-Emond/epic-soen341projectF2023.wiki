@@ -13,9 +13,9 @@ Chairperson Steven called the regular Board of Directors meeting to order at 4:1
 
 **Present:** Dominic, Steven, Asim, Gianluca, Ayoub, Sayed <br>
 
-**Absent:** <br>
+**Absent:** N/A<br>
 
-**Others Present:** <br><br></p>
+**Others Present:** N/A<br><br></p>
 
 
 
@@ -25,21 +25,40 @@ Chairperson Steven called the regular Board of Directors meeting to order at 4:1
 
 `Meeting opened at 16:15`
 
+<br>
 
 **Approval of the Agenda**
 
 **MOTION:** `Chairperson Steven moved to approve the agenda for the meeting.`<br>
-Seconded and carried without dissent
+_Seconded and carried without dissent_
 
-_Passed in unanimity_
+<br>
 
-### Topics
+**Approval of the Minutes**
 
+**MOTION:** `Developer Luca moved to approve the minutes of the Sept 15, 2023, meeting.`<br>
+_Seconded and carried without dissent_
 
-### Decisions
+<br>
+
+### Lead Developer's Report
+
+### Client-side Team's Report
+
+#### UI Developer's Report
+
+### Server-side Team's Report
+
+#### Database Developer's Report
+
+#### Backend Developer's Report
+
+### Other Business
+
+#### Scrum Master's Report
 
 ### Adjournment
 
 `Asim, seconded by Steven, motions to adjourn the meeting.`
 
-_Meeting adjourned at 17:55``_
+_Meeting adjourned at 17:55_
