@@ -1,4 +1,4 @@
-# Meeting Minutes
+# Board of Developers Meeting Minutes
 
 A repository of all the team meetings
 
