@@ -1,17 +1,35 @@
 # Board of Developers Meeting Minutes
 
-A repository of all the team meetings
+As per specifications, the following are the meeting minutes of Team 1.
 
-## Headmast
+### Board of Developers Members
 
-__Asim__, Vice-President of UI Development and Chief Coordination Officer <br>
 __Steven__, Chairperson of the Board of Developers and Chief Scrum Master <br>
+__Dominic__, President and Chief Database Officer <br>
 __Luca__, Vice-President of Client-side Development and Secretary<br>
-__Sayed__, Vice-President of Server-side Development and Chief Management Officer <br>
-__Ayoub__, Vice-President of Quality Control and Chief Database Officer <br>
-__Dominic__, President and Chief Development Officer <br>
+__Asim__, Vice-President of UI Development and Chief Client Officer <br>
+__Sayed__, Vice-President of Server-side Development and Chief Server Officer <br>
+__Ayoub__, Vice-President of Quality Control and Chief Development Officer <br>
 
-## Sept 15, 2023
+#### Committee on Client-side Development
+__Luca__, Committee Chair <br>
+__Asim__, Committee Member
+
+#### Committee on Server-side Development
+__Ayoub__, Committee Chair <br>
+__Steven__, Committee Member <br>
+__Sayed__, Committee Member <br>
+__Dominic__, Committee Member <br>
+
+#### Subcommittee Task Force on Database Development
+__Steven__, Subcommittee Member <br>
+__Dominic__, Subcommittee Member <br>
+
+#### Subcommittee Task Force on Backend Development
+__Ayoub__, Subcommittee Chair <br>
+__Sayed__, Subcommittee Member <br>
+
+## Date: Sept 15, 2023
 
 **<p align = "center">Board of Developers Meeting Minutes<br>**
 <p align = "center">Sept 15, 2023<br>
@@ -45,7 +63,7 @@ _Seconded and carried without dissent_
 
 **Approval of the Minutes**
 
-**MOTION:** `Developer Luca moved to approve the minutes of the Sept 15, 2023, meeting.`<br>
+**MOTION:** `Secretary Luca moved to approve the minutes of the Sept 15, 2023, meeting.`<br>
 _Seconded and carried without dissent_
 
 <br>
@@ -56,13 +74,15 @@ _Seconded and carried without dissent_
 
 ### Committee Reports:
 
-#### Frontend Development Committee's report provided by Committee Chair Luca
+#### Committee on Client-side Development's report provided by Committee Chair Luca
 
-#### Backend Development Committee's report provided by Committee Chair Ayoub
+#### Committee on Server-side Development's report provided by Committee Chair Ayoub
 
 ### Adjournment
 
 **MOTION:** `Developer Asim moved to adjourn the Sept 15, 2023, meeting.`<br>
 _Seconded and carried without dissent_
 
-_Meeting adjourned at 17:55_
+`Meeting adjourned at 17:55`
+
+<p align = "left">Minutes submitted by Secretary Luca on Sept 15, 2023</p>
