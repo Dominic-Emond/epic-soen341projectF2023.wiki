@@ -15,33 +15,21 @@ Chairperson Steven called the regular Board of Directors meeting to order at 4:1
 
 **Absent:** <br>
 
-**Others Present:** <br>
-
-</p>
+**Others Present:** <br><br></p>
 
 
 
-### Procedures
+### Procedures <br>
 
 **Opening of the meeting**
 
 `Meeting opened at 16:15`
 
-**Approval of the Chair**
-
-`Luca, seconded by Asim, motions to approve Steven as chair for this meeting.`
-
-_Passed in unanimity_
-
-**Approval of the Secretary**
-
-`Dominic, seconded by Sayed, motions to approve Asim as secretary for this meeting`
-
-_Passed in unanimity_
 
 **Approval of the Agenda**
 
-`Ayoud, seconded by Asim, motions to approve the agenda`
+**MOTION:** `Chairperson Steven moved to approve the agenda for the meeting.`<br>
+Seconded and carried without dissent
 
 _Passed in unanimity_
 
