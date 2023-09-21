@@ -36,7 +36,7 @@ __Sayed__, Subcommittee Member <br>
 4:15 - 5:55 PM<br>
 H Building, Concordia University<br><br><br>
 
-Chairperson Steven called the regular Board of Directors meeting to order at 4:15 PM at the H Building at Concordia University. Those in attendance and constituting a quorum were: <br><br>
+Chairperson Steven called the regular Board of Developers meeting to order at 4:15 PM at the H Building at Concordia University. Those in attendance and constituting a quorum were: <br><br>
 
 **Present:** Dominic, Steven, Asim, Gianluca, Ayoub, Sayed <br>
 
@@ -94,7 +94,7 @@ _Seconded and carried without dissent_
 4:15 - 5:55 PM<br>
 H Building, Concordia University<br><br><br>
 
-Chairperson Steven called the regular Board of Directors meeting to order at 4:15 PM at the H Building at Concordia University. Those in attendance and constituting a quorum were: <br><br>
+Chairperson Steven called the regular Board of Developers meeting to order at 4:15 PM at the H Building at Concordia University. Those in attendance and constituting a quorum were: <br><br>
 
 **Present:** Dominic, Steven, Asim, Gianluca, Ayoub, Sayed <br>
 
