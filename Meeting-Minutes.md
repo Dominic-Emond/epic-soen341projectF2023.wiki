@@ -1,4 +1,4 @@
-# Board of Developers Meeting Minutes
+# Board of Developers
 
 As per specifications, the following are the meeting minutes of Team 1.
 
