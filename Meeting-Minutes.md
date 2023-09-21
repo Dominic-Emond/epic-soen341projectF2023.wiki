@@ -4,7 +4,8 @@ A repository of all the team meetings
 
 ## Sept 15, 2023
 
-<div style="text-align: center;">Board of Developers Meeting Minutes</div>
+<p style="text-align: center;">Board of Developers Meeting Minutes</p>
+
 ***
 
 
