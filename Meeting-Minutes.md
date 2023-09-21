@@ -4,6 +4,8 @@ A repository of all the team meetings
 
 ## Sept 15, 2023
 
+<div style="text-align: center;">Board of Developers Meeting Minutes</div>
+
 **Participants:** Dominic, Steven, Asim, Gianluca, Ayoub, Sayed
 
 **Length:** 60 minutes
