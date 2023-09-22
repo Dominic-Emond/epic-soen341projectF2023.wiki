@@ -110,6 +110,13 @@ _Seconded and passed without dissent_
 **MOTION:** `Developer Sayed moved to approve the formation of the Subcommittee Task Force on Backend Development to be chaired by Ayoub.`<br>
 _Seconded and passed without dissent_
 
+<u>Elaboration of Technical Specifications</u>
+
+Developers discussed the elaboration of technical specifications to develop a real estate application. Different languages and frameworks have been discussed as potential candidates to achieve the stated objectives. It was decided that developers should defer the decision until the next meeting to give them time to research and elaborate the technical specifications.
+
+**MOTION:** `Developer Asim moved to approve deferring the programming language and framework to implement the real estate application until the next meeting.`<br>
+_Seconded and passed without dissent_
+
 ### Adjournment
 
 **MOTION:** `Developer Asim moved to adjourn the Sept 15, 2023, meeting.`<br>
