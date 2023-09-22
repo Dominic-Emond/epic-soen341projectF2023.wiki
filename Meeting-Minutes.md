@@ -56,14 +56,14 @@ Chairperson Steven called the regular Board of Developers meeting to order at 4:
 
 **Approval of the Agenda**
 
-**MOTION:** `Chairperson Steven moved to approve the agenda for the meeting.`<br>
+> **MOTION:** `Chairperson Steven moved to approve the agenda for the meeting.`<br>
 _Seconded and carried without dissent_
 
 <br>
 
 **Approval of the Minutes**
 
-**MOTION:** `Secretary Luca moved to approve the minutes of the Sept 15, 2023, meeting.`<br>
+> **MOTION:** `Secretary Luca moved to approve the minutes of the Sept 15, 2023, meeting.`<br>
 _Seconded and carried without dissent_
 
 <br>
@@ -78,7 +78,7 @@ _Seconded and carried without dissent_
 
 Scrum Commission members discussed the formation of the Board of Developers to oversee the development of a real estate application based on the agile scrum framework methodologies based on user stories. 
 
-**MOTION:** `Chairperson Steven moved to approve the formation of the Scrum Commission.`<br>
+> **MOTION:** `Chairperson Steven moved to approve the formation of the Scrum Commission.`<br>
 _Seconded and passed without dissent_
 
 </details>
@@ -91,13 +91,13 @@ _Seconded and passed without dissent_
 
 Scrum Commission members discussed the structure of the Board of Developers. Dominic volunteered to serve as President, Steven as Chairperson and Gianluca as Secretary.
 
-**MOTION:** `President Dominic moved to approve Steven as the Chairperson of the Scrum Commission's Board of Developers.`<br>
+> **MOTION:** `President Dominic moved to approve Steven as the Chairperson of the Scrum Commission's Board of Developers.`<br>
 _Seconded and passed without dissent_
 
-**MOTION:** `Chairperson Steven moved to approve Dominic as the President of the Scrum Commission.`<br>
+> **MOTION:** `Chairperson Steven moved to approve Dominic as the President of the Scrum Commission.`<br>
 _Seconded and passed without dissent_
 
-**MOTION:** `President Dominic moved to approve Gianluca as the Secretary of the Scrum Commission.`<br>
+> **MOTION:** `President Dominic moved to approve Gianluca as the Secretary of the Scrum Commission.`<br>
 _Seconded and passed without dissent_
 
 </details>
@@ -110,10 +110,10 @@ _Seconded and passed without dissent_
 
 Board of Developers discussed the formation of the Committee on Client-side Development to oversee the implementation of the frontend and UI related specifications to which Asim volunteered to chair and the Committee on Server-side Development to oversee the implementation of backend related specifications to which Sayed volunteered to chair.
 
-**MOTION:** `Secretary Gianluca moved to approve the formation of the Committee on Client-side Development to be chaired by Asim.`<br>
+> **MOTION:** `Secretary Gianluca moved to approve the formation of the Committee on Client-side Development to be chaired by Asim.`<br>
 _Seconded and passed without dissent_
 
-**MOTION:** `Developer Ayoub moved to approve the formation of the Committee on Server-side Development to be chaired by Sayed.`<br>
+> **MOTION:** `Developer Ayoub moved to approve the formation of the Committee on Server-side Development to be chaired by Sayed.`<br>
 _Seconded and passed without dissent_
 
 </details>
@@ -126,10 +126,10 @@ _Seconded and passed without dissent_
 
 Committee members on Server-side Development discussed the formation of a Subcommittee Task Force on Database Development to be chaired by Dominic to oversee the implementation of database related specifications and the formation of a Subcommittee Task Force on Backend Development to be chaired by Ayoub to oversee the implementation of backend related specifications.
 
-**MOTION:** `Developer Steven moved to approve the formation of the Subcommittee Task Force on Database Development to be chaired by Dominic.`<br>
+> **MOTION:** `Developer Steven moved to approve the formation of the Subcommittee Task Force on Database Development to be chaired by Dominic.`<br>
 _Seconded and passed without dissent_
 
-**MOTION:** `Developer Sayed moved to approve the formation of the Subcommittee Task Force on Backend Development to be chaired by Ayoub.`<br>
+> **MOTION:** `Developer Sayed moved to approve the formation of the Subcommittee Task Force on Backend Development to be chaired by Ayoub.`<br>
 _Seconded and passed without dissent_
 
 </details>
@@ -142,7 +142,7 @@ _Seconded and passed without dissent_
 
 Developers discussed the elaboration of technical specifications to develop a real estate application. Different languages and frameworks have been discussed as potential candidates to achieve the stated objectives. It was decided that developers should defer the decision until the next meeting to give them time to research and elaborate the technical specifications.
 
-**MOTION:** `Developer Asim moved to approve deferring the programming language and framework to implement the real estate application until the next meeting.`<br>
+>**MOTION:** `Developer Asim moved to approve deferring the programming language and framework to implement the real estate application until the next meeting.`<br>
 _Seconded and passed without dissent_
 
 </details>
@@ -153,12 +153,14 @@ _Seconded and passed without dissent_
 
 <summary><u>Adjournment</u></summary>
 
-**MOTION:** `Developer Asim moved to adjourn the Sept 15, 2023, meeting.`<br>
+<br>
+
+> **MOTION:** `Developer Asim moved to adjourn the Sept 15, 2023, meeting.`<br>
 _Seconded and carried without dissent_
 
-`Meeting adjourned at 17:55`
-
 </details>
+
+`Meeting adjourned at 17:55`
 
 <p align = "left">Minutes submitted by Secretary Luca on Sept 15, 2023</p>
 
