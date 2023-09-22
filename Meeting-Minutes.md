@@ -70,14 +70,24 @@ _Seconded and carried without dissent_
 
 ### Initial Report
 
-<u>Formation of the Scrum Commission</u>
+<details open>
+
+<summary><u>Formation of the Scrum Commission</u></summary>
+
+<br>
 
 Scrum Commission members discussed the formation of the Board of Developers to oversee the development of a real estate application based on the agile scrum framework methodologies based on user stories. 
 
 **MOTION:** `Chairperson Steven moved to approve the formation of the Scrum Commission.`<br>
 _Seconded and passed without dissent_
 
-<u>Formation of the Board of Developers</u>
+</details>
+
+<details open>
+
+<summary><u>Formation of the Board of Developers</u></summary>
+
+<br>
 
 Scrum Commission members discussed the structure of the Board of Developers. Dominic volunteered to serve as President, Steven as Chairperson and Gianluca as Secretary.
 
@@ -90,7 +100,13 @@ _Seconded and passed without dissent_
 **MOTION:** `President Dominic moved to approve Gianluca as the Secretary of the Scrum Commission.`<br>
 _Seconded and passed without dissent_
 
-<u>Formation of the Committees</u>
+</details>
+
+<details open>
+
+<summary><u>Formation of the Committees</u></summary>
+
+<br>
 
 Board of Developers discussed the formation of the Committee on Client-side Development to oversee the implementation of the frontend and UI related specifications to which Asim volunteered to chair and the Committee on Server-side Development to oversee the implementation of backend related specifications to which Sayed volunteered to chair.
 
@@ -100,7 +116,13 @@ _Seconded and passed without dissent_
 **MOTION:** `Developer Ayoub moved to approve the formation of the Committee on Server-side Development to be chaired by Sayed.`<br>
 _Seconded and passed without dissent_
 
-<u>Formation of the Subcommittee Task Forces</u>
+</details>
+
+<details open>
+
+<summary><u>Formation of the Subcommittee Task Forces</u></summary>
+
+<br>
 
 Committee members on Server-side Development discussed the formation of a Subcommittee Task Force on Database Development to be chaired by Dominic to oversee the implementation of database related specifications and the formation of a Subcommittee Task Force on Backend Development to be chaired by Ayoub to oversee the implementation of backend related specifications.
 
@@ -110,19 +132,33 @@ _Seconded and passed without dissent_
 **MOTION:** `Developer Sayed moved to approve the formation of the Subcommittee Task Force on Backend Development to be chaired by Ayoub.`<br>
 _Seconded and passed without dissent_
 
-<u>Elaboration of Technical Specifications</u>
+</details>
+
+<details open>
+
+<summary><u>Elaboration of Technical Specifications</u></summary>
+
+<br>
 
 Developers discussed the elaboration of technical specifications to develop a real estate application. Different languages and frameworks have been discussed as potential candidates to achieve the stated objectives. It was decided that developers should defer the decision until the next meeting to give them time to research and elaborate the technical specifications.
 
 **MOTION:** `Developer Asim moved to approve deferring the programming language and framework to implement the real estate application until the next meeting.`<br>
 _Seconded and passed without dissent_
 
+</details>
+
 ### Adjournment
+
+<details open>
+
+<summary><u>Adjournment</u></summary>
 
 **MOTION:** `Developer Asim moved to adjourn the Sept 15, 2023, meeting.`<br>
 _Seconded and carried without dissent_
 
 `Meeting adjourned at 17:55`
+
+</details>
 
 <p align = "left">Minutes submitted by Secretary Luca on Sept 15, 2023</p>
 
