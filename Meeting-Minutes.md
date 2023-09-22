@@ -1,15 +1,15 @@
-# Board of Developers
+# Board of Developers of the Scrum Commission
 
-As per specifications, the following are on the record as meeting minutes of the Board of Developers for Team One.
+As per specifications, the following meeting minutes are for the record on the Board of Developers regular and special meetings for the Scrum Commission. The regular meetings of the Board of Developers are held once weekly. The Board of Developers is composed of the _Committee on Client-side Development_ which oversees the implementation of the user interface (UI) and other frontend specifications and the _Committee on Server-side Development_ which is composed of the _Subcommittee Task Force on Database Development_ which oversees the implementation of database specifications and the _Subcommittee Task Force on Backend Development_ which oversees the implementation of backend specifications.
 
 ### Board of Developers Members
 
 __Steven__, Chairperson of the Board of Developers and Chief Scrum Master <br>
 __Dominic__, President and Chief Database Officer <br>
 __Luca__, Vice-President of Client-side Development and Secretary <br>
-__Asim__, Vice-President of UI Development and Chief Client Officer <br>
-__Sayed__, Vice-President of Server-side Development and Chief Server Officer <br>
-__Ayoub__, Vice-President of Quality Control and Chief Development Officer <br>
+__Asim__, Vice-President of UI Development and Chief Operating Officer <br>
+__Sayed__, Vice-President of Server-side Development and Chief Technology Officer <br>
+__Ayoub__, Vice-President of Quality Control and Chief Application Officer <br>
 
 #### Committee on Client-side Development
 __Luca__, Committee Chair <br>
@@ -68,15 +68,47 @@ _Seconded and carried without dissent_
 
 <br>
 
-### President's Report
+### Initial Report
 
-### Scrum Master's Report
+<u>Formation of the Scrum Commission</u>
 
-### Committee Reports:
+Scrum Commission members discussed the formation of the Board of Developers to oversee the development of a real estate application based on the agile scrum framework methodologies based on user stories. 
 
-#### Committee on Client-side Development's report provided by Committee Chair Luca
+**MOTION:** `Chairperson Steven moved to approve the formation of the Scrum Commission.`<br>
+_Seconded and passed without dissent_
 
-#### Committee on Server-side Development's report provided by Committee Chair Ayoub
+<u>Formation of the Board of Developers</u>
+
+Scrum Commission members discussed the structure of the Board of Developers. Dominic volunteered to serve as President, Steven as Chairperson and Gianluca as Secretary.
+
+**MOTION:** `President Dominic moved to approve Steven as the Chairperson of the Scrum Commission's Board of Developers.`<br>
+_Seconded and passed without dissent_
+
+**MOTION:** `Chairperson Steven moved to approve Dominic as the President of the Scrum Commission.`<br>
+_Seconded and passed without dissent_
+
+**MOTION:** `President Dominic moved to approve Gianluca as the Secretary of the Scrum Commission.`<br>
+_Seconded and passed without dissent_
+
+<u>Formation of the Committees</u>
+
+Board of Developers discussed the formation of the Committee on Client-side Development to oversee the implementation of the frontend and UI related specifications to which Asim volunteered to chair and the Committee on Server-side Development to oversee the implementation of backend related specifications to which Sayed volunteered to chair.
+
+**MOTION:** `Secretary Gianluca moved to approve the formation of the Committee on Client-side Development to be chaired by Asim.`<br>
+_Seconded and passed without dissent_
+
+**MOTION:** `Developer Ayoub moved to approve the formation of the Committee on Server-side Development to be chaired by Sayed.`<br>
+_Seconded and passed without dissent_
+
+<u>Formation of the Subcommittee Task Forces</u>
+
+Committee members on Server-side Development discussed the formation of a Subcommittee Task Force on Database Development to be chaired by Dominic to oversee the implementation of database related specifications and the formation of a Subcommittee Task Force on Backend Development to be chaired by Ayoub to oversee the implementation of backend related specifications.
+
+**MOTION:** `Developer Steven moved to approve the formation of the Subcommittee Task Force on Database Development to be chaired by Dominic.`<br>
+_Seconded and passed without dissent_
+
+**MOTION:** `Developer Sayed moved to approve the formation of the Subcommittee Task Force on Backend Development to be chaired by Ayoub.`<br>
+_Seconded and passed without dissent_
 
 ### Adjournment
 
@@ -132,9 +164,9 @@ _Seconded and carried without dissent_
 
 ### Committee Reports:
 
-#### Committee on Client-side Development's report provided by Committee Chair Luca
+#### Committee on Client-side Development's report provided by Committee Chair Asim
 
-#### Committee on Server-side Development's report provided by Committee Chair Ayoub
+#### Committee on Server-side Development's report provided by Committee Chair Sayed
 
 ### Adjournment
 
