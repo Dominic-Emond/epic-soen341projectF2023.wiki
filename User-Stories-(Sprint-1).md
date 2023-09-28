@@ -1,4 +1,4 @@
-# User Stories For Sprint 1
+# User Stories (Sprint 1)
 
 1. As a Homebuyer I want to be able to view property listings and search for property listings in order to find the best living area given my search filters so that I can find a housing property that satisfies me.
 
