@@ -1,0 +1,27 @@
+# Detailed log of each member's contribution for Sprint 1:
+## Gianluca Girardi
+### README file
+* Completed _Description of the Project_.
+* Added _Project Approach and Technology_.
+* Contributed to the creation of _Team Members and Roles_  first draft.
+### User Stories
+* First draft of the user stories.
+### Task Breakdown
+* Helped in deriving tasks from user stories and assigned them to team members.
+### Plan for next Sprint
+(TBA)
+### Meeting Minutes
+(TO DO)
+
+## Asim Rahman
+### User Stories
+
+
+### Task Breakdown
+
+
+### Plan for next Sprint
+(TBA)
+
+### Meeting Minutes
+(TO DO)
