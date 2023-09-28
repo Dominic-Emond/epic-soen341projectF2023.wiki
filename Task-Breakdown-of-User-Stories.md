@@ -7,7 +7,7 @@ To allow administrator and broker to create, read, update and delete a front end
 
 Creation of the front end display. [5]
 
-To be completed by Gianluca.
+To be completed by Gianluca and Asim.
 
 Creation of a Database to Store Properties: [8]
 
@@ -21,9 +21,9 @@ To be completed by Ayoub and Dominic.
 
 ***
 
-Implement a search function that allows clients to search property listings by price and other types.
+Usage of forms that allows clients to search property listings by price and other types.
 
-To be completed by Steven.
+To be completed by Asim and Gianluca.
 
 ### Request Access to View Property: [3]
 
@@ -31,4 +31,4 @@ To be completed by Steven.
 
 Send a request to the broker of the property to view it at a certain date. Either accept the date or reschedule and wait for confirmation from both parties.
 
-To be completed by Asim.
+To be completed by Steven and Dominic.
