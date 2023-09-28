@@ -1,11 +1,11 @@
 
-### CRUD Operations: [16]
+### CRUD Operations: [21]
 To allow administrator and broker to create, read, update and delete a front end, database and backend systems need to be created. 
 
-Creation of front end display. [3]
+Creation of front end display. [5]
 
 
-Creation of Database to Store Properties: [5]
+Creation of Database to Store Properties: [8]
 
 
 Creation of Backend System: [8]
