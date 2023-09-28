@@ -8,7 +8,7 @@ __Steven__, Chairperson of the Board of Developers and Chief Scrum Master <br>
 __Dominic__, President and Chief Database Officer <br>
 __Luca__, Vice-President of Client-side Development and Secretary <br>
 __Asim__, Vice-President of UI Development and Chief Operating Officer <br>
-__Sayed__, Vice-President of Server-side Development and Chief Technology Officer <br>
+__Pouya__, Vice-President of Server-side Development and Chief Technology Officer <br>
 __Ayoub__, Vice-President of Quality Control and Chief Application Officer <br>
 
 #### Committee on Client-side Development
@@ -18,7 +18,7 @@ __Asim__, Committee Member
 #### Committee on Server-side Development
 __Ayoub__, Committee Chair <br>
 __Steven__, Committee Member <br>
-__Sayed__, Committee Member <br>
+__Pouya__, Committee Member <br>
 __Dominic__, Committee Member <br>
 
 #### Subcommittee Task Force on Database Development
@@ -27,7 +27,7 @@ __Dominic__, Subcommittee Member <br>
 
 #### Subcommittee Task Force on Backend Development
 __Ayoub__, Subcommittee Chair <br>
-__Sayed__, Subcommittee Member <br>
+__Pouya__, Subcommittee Member <br>
 
 ## Date: Sept 15, 2023
 
@@ -38,7 +38,7 @@ H Building, Concordia University<br><br><br>
 
 Chairperson Steven called the regular Board of Developers meeting to order at 4:15 PM at the H Building at Concordia University. Those in attendance and constituting a quorum were: <br><br>
 
-**Present:** Dominic, Steven, Asim, Gianluca, Ayoub, Sayed <br>
+**Present:** Dominic, Steven, Asim, Gianluca, Ayoub, Pouya <br>
 
 **Absent:** N/A<br>
 
@@ -108,12 +108,12 @@ _Seconded and passed without dissent_
 
 <br>
 
-Board of Developers discussed the formation of the Committee on Client-side Development to oversee the implementation of the frontend and UI related specifications to which Asim volunteered to chair and the Committee on Server-side Development to oversee the implementation of backend related specifications to which Sayed volunteered to chair.
+Board of Developers discussed the formation of the Committee on Client-side Development to oversee the implementation of the frontend and UI related specifications to which Asim volunteered to chair and the Committee on Server-side Development to oversee the implementation of backend related specifications to which Pouya volunteered to chair.
 
 > **MOTION:** `Secretary Gianluca moved to approve the formation of the Committee on Client-side Development to be chaired by Asim.`<br>
 _Seconded and passed without dissent_
 
-> **MOTION:** `Developer Ayoub moved to approve the formation of the Committee on Server-side Development to be chaired by Sayed.`<br>
+> **MOTION:** `Developer Ayoub moved to approve the formation of the Committee on Server-side Development to be chaired by Pouya.`<br>
 _Seconded and passed without dissent_
 
 </details>
@@ -129,7 +129,7 @@ Committee members on Server-side Development discussed the formation of a Subcom
 > **MOTION:** `Developer Steven moved to approve the formation of the Subcommittee Task Force on Database Development to be chaired by Dominic.`<br>
 _Seconded and passed without dissent_
 
-> **MOTION:** `Developer Sayed moved to approve the formation of the Subcommittee Task Force on Backend Development to be chaired by Ayoub.`<br>
+> **MOTION:** `Developer Pouya moved to approve the formation of the Subcommittee Task Force on Backend Development to be chaired by Ayoub.`<br>
 _Seconded and passed without dissent_
 
 </details>
@@ -173,7 +173,7 @@ H Building, Concordia University<br><br><br>
 
 Chairperson Steven called the regular Board of Developers meeting to order at 4:15 PM at the H Building at Concordia University. Those in attendance and constituting a quorum were: <br><br>
 
-**Present:** Dominic, Steven, Asim, Gianluca, Ayoub, Sayed <br>
+**Present:** Dominic, Steven, Asim, Gianluca, Ayoub, Pouya <br>
 
 **Absent:** N/A<br>
 
@@ -211,7 +211,7 @@ _Seconded and carried without dissent_
 
 #### Committee on Client-side Development's report provided by Committee Chair Asim
 
-#### Committee on Server-side Development's report provided by Committee Chair Sayed
+#### Committee on Server-side Development's report provided by Committee Chair Pouya
 
 ### Adjournment
 
