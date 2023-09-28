@@ -13,7 +13,24 @@
 ### Meeting Minutes
 (TO DO)
 
+***
+
 ## Asim Rahman
+### User Stories
+
+
+### Task Breakdown
+
+
+### Plan for next Sprint
+(TBA)
+
+### Meeting Minutes
+(TO DO)
+
+***
+
+## Seyed Pouya Ghorashi Sarvestani
 ### User Stories
 
 
