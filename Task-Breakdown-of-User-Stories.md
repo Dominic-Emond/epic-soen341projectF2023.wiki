@@ -3,7 +3,7 @@
 To allow administrator and broker to create, read, update and delete a front end, database and backend systems need to be created. 
 
 Creation of front end display. [5]
-To be completed by Gianluca.
+/n To be completed by Gianluca.
 
 Creation of Database to Store Properties: [8]
 To be completed by Pouya and Ayoub.
