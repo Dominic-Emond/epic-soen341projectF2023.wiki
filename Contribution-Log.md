@@ -32,7 +32,22 @@
 
 ## Seyed Pouya Ghorashi Sarvestani
 ### User Stories
+Refined User Stories.
 
+### Task Breakdown
+Translation of user stories into task breakdowns.
+
+### Plan for next Sprint
+(TBA)
+
+### Meeting Minutes
+(TO DO)
+
+***
+
+## Ayoub Kchaou
+### User Stories
+Creation of User Stories.
 
 ### Task Breakdown
 
