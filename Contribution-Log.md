@@ -3,7 +3,7 @@
 ### README file
 * Completed _Description of the Project_.
 * Added _Project Approach and Technology_.
-* Contributed to the creation of _Team Members and Roles_  first draft.
+* Contributed to the creation of _Team Members and Roles_  (first draft).
 ### User Stories
 * First draft of the user stories.
 ### Task Breakdown
