@@ -5,15 +5,15 @@ To allow administrator and broker to create, read, update and delete a front end
 ***
 
 
-Creation of front end display. [5]
+Creation of the front end display. [5]
 
 To be completed by Gianluca.
 
-Creation of Database to Store Properties: [8]
+Creation of a Database to Store Properties: [8]
 
 To be completed by Pouya and Ayoub.
 
-Creation of Backend System: [8]
+Creation of the Backend System: [8]
 
 To be completed by Ayoub and Dominic.
 
@@ -21,7 +21,7 @@ To be completed by Ayoub and Dominic.
 
 ***
 
-Allow clients to search property listings by price and other types.
+Implement a search function that allows clients to search property listings by price and other types.
 
 To be completed by Steven.
 
