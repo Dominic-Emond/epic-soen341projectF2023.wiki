@@ -30,6 +30,9 @@
 ### Rules to follow by the EPIC team
 * Created the page for the rules to follow according to the agile Scrum methodology 
 
+### Communication
+* Created a group chat on WhatsApp and Discord
+
 ### Meeting Minutes
 (TO DO)
 
