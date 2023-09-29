@@ -16,14 +16,19 @@
 ***
 
 ## Asim Rahman
+### README file
+* Created the section for the project approach
 ### User Stories
-
+* Contributed in generating ideas and creating a draft 
 
 ### Task Breakdown
-
+* Contributed in generating ideas for the task distributions among team members
 
 ### Plan for next Sprint
-(TBA)
+* Created the page of the plan for the next sprint
+
+### Rules to follow by the EPIC team
+* Created the page for the rules to follow according to the agile Scrum methodology 
 
 ### Meeting Minutes
 (TO DO)
