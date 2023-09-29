@@ -33,5 +33,4 @@ To be completed by Asim and Gianluca.
 
 To be completed by Steven and Dominic.
 
-
-### Note: The search of properties was one of the main features for Sprint 1 according to the project description, but seems infeasible to complete with everything else for Sprint 2. It will be worked on during another sprint.
+Note: The search of properties was one of the main features for Sprint 1 according to the project description, but seems infeasible to complete with everything else for Sprint 2. It will be worked on during another sprint.
