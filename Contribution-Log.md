@@ -65,3 +65,17 @@ Creation of User Stories.
 
 ### Meeting Minutes
 (TO DO)
+
+***
+## Dominic Emond
+### README File
+* Added summary of the different team member roles.
+* Added Alternatives to the framework used with qualitative reasoning.
+* Added Link to Git Rules Wiki Page.
+* Fixed Grammar Errors.
+
+### Wiki
+* Added a Git Rules page to follow for the project.
+
+### User Stories
+* Helped define the core elements that should be focused on for the user stories of Sprint 1.
