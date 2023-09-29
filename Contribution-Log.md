@@ -9,9 +9,11 @@
 ### Task Breakdown
 * Helped in deriving tasks from user stories and assigned them to team members.
 ### Plan for next Sprint
-(TBA)
+Creation of the front end system for the website.
 ### Meeting Minutes
-(TO DO)
+September 14th 16:15 - 18:00.
+September 21th 16:15 - 18:00.
+September 28th 16:15 - 18:00.
 
 ***
 
@@ -34,7 +36,9 @@
 * Created a group chat on WhatsApp and Discord
 
 ### Meeting Minutes
-(TO DO)
+September 14th 16:15 - 18:00.
+September 21th 16:15 - 18:00.
+September 28th 16:15 - 18:00.
 
 ***
 
@@ -50,7 +54,9 @@ Assigning values to the task respective to how much time it requires.
 To create the database portion of the website.
 
 ### Meeting Minutes
-(TO DO)
+September 14th 16:15 - 18:00.
+September 21th 16:15 - 18:00.
+September 28th 16:15 - 18:00.
 
 ***
 
@@ -62,10 +68,13 @@ Creation of User Stories.
 
 
 ### Plan for next Sprint
-(TBA)
+Creation of backend system for the website.
+Help in creating database.
 
 ### Meeting Minutes
-(TO DO)
+September 14th 16:15 - 18:00.
+September 21th 16:15 - 18:00.
+September 28th 16:15 - 18:00.
 
 ***
 ## Dominic Emond
