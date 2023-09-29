@@ -1,7 +1,7 @@
 # Plan for Sprint 1
 ## Scrum meeting
 * These meetings should happen as much as possible (minimum three times per week)
-* Brief meeting to update everyone on the progress(Around 15 minutes)
+* Brief meeting to update everyone on the progress (Around 15 minutes)
 1. What is happening
 2. What problems are being faced
 ## Planning meeting
