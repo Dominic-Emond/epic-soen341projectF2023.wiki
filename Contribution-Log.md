@@ -44,9 +44,10 @@ Refined User Stories.
 
 ### Task Breakdown
 Translation of user stories into task breakdowns.
+Assigning values to the task respective to how much time it requires.
 
 ### Plan for next Sprint
-(TBA)
+To create the database portion of the website.
 
 ### Meeting Minutes
 (TO DO)
