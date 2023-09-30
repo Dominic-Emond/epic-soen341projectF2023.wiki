@@ -27,7 +27,8 @@ September 28th 16:15 - 18:00.
 * Contributed in generating ideas for the task distributions among team members
 
 ### Plan for next Sprint
-* Created the page of the plan for the next sprint
+* Created the page of the plan for the next sprint on GitHub
+* To create the front end aspect of the project
 
 ### Rules to follow by the EPIC team
 * Created the page for the rules to follow according to the agile Scrum methodology 
