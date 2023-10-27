@@ -2,7 +2,7 @@
 
 ## About our Electronic Property InterChange (EPIC)
 
-<img align="left" width="300" alt="noah" src="https://github.com/AsimRahman88/epic-soen341projectF2023/assets/115668671/f93cbd25-98ba-452c-9302-69ec233bb019">
+<img align="left" width="280" alt="noah" src="https://github.com/AsimRahman88/epic-soen341projectF2023/assets/115668671/f93cbd25-98ba-452c-9302-69ec233bb019">
 
 The _Association of Greedy Investors Landlords and Entrepreneurs_, after a long protracted turf war against a cabal of organizations against their crusade for the right for "alternative brokers" to list properties on the regulated multiple listing services (MLS), has started the Commission of a Software that creates, reads, updates and dematerializes (the Scrum Commission) to implement an alternative MLS called the _Electronic Property InterChange_.
 
@@ -15,4 +15,4 @@ The _Association of Greedy Investors Landlords and Entrepreneurs_, after a long 
 
 **EPIC Accounts**
 
-![EPIC_Permissions](https://github.com/AsimRahman88/epic-soen341projectF2023/assets/115668671/afd01f7c-ad96-4fd5-8a53-1698f73ca532)
+<img width="508" alt="EPIC_Permissions" src="https://github.com/AsimRahman88/epic-soen341projectF2023/assets/115668671/99810a26-01cf-482b-b72c-5fd3b3c61aab">
