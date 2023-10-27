@@ -1,4 +1,4 @@
-<p align="center";>:globe_with_meridians: The Scrum Commission's <br>Official Wiki of the Electronic Property InterChange</p>
+<img width="1153" alt="epic" src="https://github.com/AsimRahman88/epic-soen341projectF2023/assets/115668671/c3e9ec3a-5530-429a-8550-07208fa1125c">
 
 ## About the Electronic Property InterChange
 
