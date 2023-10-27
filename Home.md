@@ -15,6 +15,4 @@ The _Association of Greedy Investors Landlords and Entrepreneurs_, after a long 
 
 **EPIC Accounts**
 
-* System Administrator (Super) which can perform CRUD Ops on brokers.
-* Broker with a valid BrokerID which can perform CRUD Ops on property listings.
-* Client whom can navigate their EPIC interface anonymously or register.
+![EPIC Permissions](https://github.com/AsimRahman88/epic-soen341projectF2023/assets/115668671/fea4bf80-7dc1-484f-a003-a3fd5081c9cc)
