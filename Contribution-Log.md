@@ -43,6 +43,30 @@ September 28th 16:15 - 18:00.
 
 ***
 
+## Steven Pong
+
+### README
+* Elaborated the README file structure
+
+### Task Breakdown
+* Elaborated the architecture
+
+### Plan for next Sprint
+* Elaborate the database structure
+
+### User Stories
+* Elaborated the narrative of the stories
+
+### Communication
+* Elaborated the meeting minute structure
+
+### Meeting Minutes
+September 14th 16:15 - 18:00.
+September 21th 16:15 - 18:00.
+September 28th 16:15 - 18:00.
+
+***
+
 ## Seyed Pouya Ghorashi Sarvestani
 ### User Stories
 Refined User Stories.
