@@ -44,12 +44,15 @@ September 28th 16:15 - 18:00.
 ***
 
 ## Steven Pong
+<img align="right" width="204" alt="Sleeping" src="https://github.com/AsimRahman88/epic-soen341projectF2023/assets/115668671/0680a721-ec67-41ac-b71b-d6087f51a6c7">
 
 ### README
 * Elaborated the README file structure
 
 ### Task Breakdown
 * Elaborated the architecture
+* Created EPIC Experience Flowchart
+* Created EPIC Permissions Flowchart
 
 ### Plan for next Sprint
 * Elaborate the database structure
@@ -61,9 +64,9 @@ September 28th 16:15 - 18:00.
 * Elaborated the meeting minute structure
 
 ### Meeting Minutes
-September 14th 16:15 - 18:00.
-September 21th 16:15 - 18:00.
-September 28th 16:15 - 18:00.
+September 14th 16:15 - 18:00. <br/>
+September 21th 16:15 - 18:00. <br/>
+September 28th 16:15 - 18:00. <br/>
 
 ***
 
