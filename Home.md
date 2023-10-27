@@ -15,4 +15,4 @@ The _Association of Greedy Investors Landlords and Entrepreneurs_, after a long 
 
 **EPIC Accounts**
 
-![EPIC Permissions](https://github.com/AsimRahman88/epic-soen341projectF2023/assets/115668671/fea4bf80-7dc1-484f-a003-a3fd5081c9cc)
+![EPIC Permissions](https://github.com/AsimRahman88/epic-soen341projectF2023/assets/115668671/9e8416c0-46e8-405e-85b5-3980e0f9fa5b)
