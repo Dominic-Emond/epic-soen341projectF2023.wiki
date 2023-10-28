@@ -1,4 +1,5 @@
-<img width="1153" alt="epic" src="https://github.com/AsimRahman88/epic-soen341projectF2023/assets/115668671/c3e9ec3a-5530-429a-8550-07208fa1125c">
+![banner](https://github.com/AsimRahman88/epic-soen341projectF2023/assets/115668671/317ad46a-637d-4040-b6ff-55d30d2c8fd1)
+
 
 ## About our Electronic Property InterChange (EPIC)
 
