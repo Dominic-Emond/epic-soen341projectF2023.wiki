@@ -2,11 +2,13 @@
 ## Gianluca Girardi
 
 ### Front End
+* created search filter for website (Usage of forms that allows clients to search property listings by price and other types)
+* CRUD operations (Creation of the front end display)
 * created main design of the website
 * created "home" page
 * created "log in" page
 * created "create account" page
-*created "property listing" page
+* created "property listing" page
 
 ### Meeting Minutes
 October 14th 16:15 - 18:00.
@@ -21,6 +23,7 @@ October 25th 16:15 - 18:00.
 * created search filter for website (Usage of forms that allows clients to search property listings by price and other types)
 * CRUD operations (Creation of the front end display)
 * contributed in the main design of the website
+* created various housing pages for the property listing
 
 ### Plan for next sprint (section on GitHub)
 * contributed for plan for next sprint section of GitHub by doing task breakdown
