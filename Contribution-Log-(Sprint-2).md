@@ -11,7 +11,7 @@
 ### Meeting Minutes
 October 14th 16:15 - 18:00.
 October 21th 16:15 - 18:00.
-October 28th 16:15 - 18:00.
+October 25th 16:15 - 18:00.
 
 ***
 
@@ -30,7 +30,7 @@ October 28th 16:15 - 18:00.
 ### Meeting Minutes
 October 14th 16:15 - 18:00.
 October 21th 16:15 - 18:00.
-October 28th 16:15 - 18:00.
+October 25th 16:15 - 18:00.
 
 ***
 
@@ -52,7 +52,7 @@ October 28th 16:15 - 18:00.
 ### Meeting Minutes
 October 14th 16:15 - 18:00. <br/>
 October 21th 16:15 - 18:00. <br/>
-Octoberber 28th 16:15 - 18:00. <br/>
+Octoberber 25th 16:15 - 18:00. <br/>
 
 ***
 
@@ -72,7 +72,7 @@ Octoberber 28th 16:15 - 18:00. <br/>
 ### Meeting Minutes
 October 14th 16:15 - 18:00.
 October 21th 16:15 - 18:00.
-October 28th 16:15 - 18:00.
+October 25th 16:15 - 18:00.
 
 ***
 
@@ -85,7 +85,7 @@ October 28th 16:15 - 18:00.
 ### Meeting Minutes
 October 14th 16:15 - 18:00.
 October 21th 16:15 - 18:00.
-October 28th 16:15 - 18:00.
+October 25th 16:15 - 18:00.
 
 ***
 ## Dominic Emond
@@ -96,6 +96,6 @@ October 28th 16:15 - 18:00.
 ### Meeting Minutes
 October 14th 16:15 - 18:00.
 October 21th 16:15 - 18:00.
-October 28th 16:15 - 18:00.
+October 25th 16:15 - 18:00.
 
 
