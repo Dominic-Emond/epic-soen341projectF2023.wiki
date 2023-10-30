@@ -27,7 +27,7 @@ October 25th 16:15 - 18:00.
 
 ### Plan for next sprint (section on GitHub)
 * contributed for plan for next sprint section of GitHub by doing task breakdown
-*created contribution log page on GitHub
+* created contribution log page on GitHub
 
 
 ### Meeting Minutes
