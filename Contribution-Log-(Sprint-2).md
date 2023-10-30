@@ -1,4 +1,4 @@
-# Detailed log of each member's contribution for Sprint 1:
+# Detailed log of each member's contribution for Sprint 2:
 ## Gianluca Girardi
 
 ### Front End
