@@ -93,8 +93,15 @@ October 25th 16:15 - 18:00.
 ***
 ## Dominic Emond
 
-### Data Base
-* Requested to view Property (Send a request to the broker of the property to view it at a certain date. Either accept the date or reschedule and wait for confirmation from both parties.)
+### Database
+* Created Database Design that could easily implement the CRUD Operations for EPIC
+* Wrote SQL to create the database with Tables, Columns and Keys
+* Implemented the Database in a publicly accessible server.
+
+### API
+* Helped for the understanding on how to to create API Points
+* Helped with the design of the API
+* Showed Postman and how to implement it to help the API and Frontend team
 
 ### Meeting Minutes
 October 14th 16:15 - 18:00.
