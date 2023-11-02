@@ -50,6 +50,7 @@ October 25th 16:15 - 18:00.
 
 ### Plan for next Sprint (section on GitHub)
 * Elaborate the database structure
+* Create EPIC UML
 
 
 ### Meeting Minutes
