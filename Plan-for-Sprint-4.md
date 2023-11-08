@@ -1,0 +1,18 @@
+# Plan for Sprint 4
+
+***
+
+## User Stories for Sprint 4
+1. As a homebuyer, I want to be able to calculate the mortgage payment of a property to be able to know if I can afford it.
+2. (need to introduce a quality of life feature to beat competitors)
+
+***
+
+### Composition of Tasks
+
+1. Add a feature that allows homebuyers to calculate mortgage payment of properties. [5]
+   * Front aspect of task to be completed by Asim  and Gianluca [2]
+   * Database aspect of task to be completed by Steven and Dominic [1]
+   * Back end aspect of task to be completed by Pouya and Ayoub [2]
+
+2. (whatever quality of life feature we choose)
