@@ -9,7 +9,7 @@
 
 ## User Stories for Sprint 4
 1. As a homebuyer, I want to be able to calculate the mortgage payment of a property to be able to know if I can afford it.
-2. (need to introduce a quality of life feature to beat competitors)
+2. As a homebuyer, I want to be able to query property listings based on location to find properties in my desired area
 
 ***
 
@@ -20,7 +20,9 @@
    * Database aspect of task to be completed by Steven and Dominic [1]
    * Back end aspect of task to be completed by Pouya and Ayoub [2]
 
-2. (whatever quality of life feature we choose)
+2. Add a feature that allows homebuyers to query property listings based on location
+   * Front aspect of task to be completed by Asim  and Gianluca [2]
+   * Back end aspect of task to be completed by Pouya and Ayoub [2]
 
 3. Creation of acceptance tests to check search function
 
