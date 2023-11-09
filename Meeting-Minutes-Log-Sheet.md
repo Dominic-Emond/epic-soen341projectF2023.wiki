@@ -51,7 +51,7 @@ Made sure everyone was on track
 
 Creation of User stories for Sprint 2
 
-# Meeting 7 (October 23 16:15 - 18:00)
+# Meeting 7 (October 23 19:45 - 22:00)
 ## Attendees: Ayoub, Pouya, Dom
 Discussed how to integrate backend API with Database
 
@@ -59,7 +59,7 @@ Discussed how to integrate backend API with Database
 ## Attendees: All members were present
 Discussed how to integrate front end with database
 
-# Meeting 9 (October 28 16:15 - 18:00)
+# Meeting 9 (October 28 19:00 - 20:00)
 ## Attendees: Asim, Luca, Steven
 Discussed how to integrate front end with database
 
