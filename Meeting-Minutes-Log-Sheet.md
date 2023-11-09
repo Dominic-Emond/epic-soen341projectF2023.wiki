@@ -48,6 +48,7 @@ Ayoub created API using FastAPI
 # Meeting 6 (October 19 16:15 - 18:00)
 ## Attendees: All members were present
 Made sure everyone was on track 
+
 Creation of User stories for Sprint 2
 
 # Meeting 7 (October 23 16:15 - 18:00)
