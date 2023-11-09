@@ -51,7 +51,9 @@ November 04 13:15 - 14:35
 ### Back End
 Back end aspect that allows homebuyers to view brokers and their respective properties
 
-Back end feature that allows broker to view, accept or reject offer
+### Creation of Plan for Next Sprint Page(Github)
+Contributed for plan for next sprint section of GitHub by doing task breakdown
+Created contribution log page on GitHub
 
 ### Meeting Minutes
 November 02 16:15 - 18:00
