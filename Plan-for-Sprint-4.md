@@ -24,4 +24,4 @@
 
 3. Creation of acceptance tests to check search function
 
-4. Creation of acceptance test to create a offer from homebuyer to broker
+4. Creation of acceptance test to check creation of a offer from homebuyer to broker
