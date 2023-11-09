@@ -48,6 +48,7 @@ November 04 13:15 - 14:35
 
 ### API Development
 Included function to search for specific brokers from database
+
 Attempted to implement feature to submit offer to broker
 
 ### Meeting Minutes
