@@ -21,3 +21,7 @@
    * Back end aspect of task to be completed by Pouya and Ayoub [2]
 
 2. (whatever quality of life feature we choose)
+
+3. Creation of acceptance tests to check search function
+
+4. Creation of acceptance test to create a offer from homebuyer to broker
