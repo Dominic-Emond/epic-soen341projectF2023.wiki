@@ -2,6 +2,11 @@
 
 ***
 
+## Task that need to be pushed to Sprint 4
+
+1. Creation of acceptance tests to check search function
+2. Creation of acceptance test to create a offer from homebuyer to broker
+
 ## User Stories for Sprint 4
 1. As a homebuyer, I want to be able to calculate the mortgage payment of a property to be able to know if I can afford it.
 2. (need to introduce a quality of life feature to beat competitors)
