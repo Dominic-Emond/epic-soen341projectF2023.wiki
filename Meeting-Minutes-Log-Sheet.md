@@ -36,7 +36,7 @@ Creation of user stories:
 
 Distributed Tasks to members
 
-# Meeting 5 (October 1216:15 - 18:00)
+# Meeting 5 (October 12 16:15 - 18:00)
 ## Attendees: All members were present
 
 Discussed front end aesthetic
