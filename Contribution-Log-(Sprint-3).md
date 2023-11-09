@@ -72,6 +72,9 @@ Back end feature that allows broker to view, accept or reject offer
 ### API Development
 Included function to search for specific brokers from database
 
+### Unit Test
+Creation of unit tests to test functionalities
+
 Attempted to implement feature to submit offer to broker
 
 ### Meeting Minutes
@@ -86,6 +89,9 @@ November 04 13:15 - 14:35
 Database end aspect that allows homebuyers to view brokers and their respective properties
 
 Database aspect that saves offers from homebuyers
+
+### Unit Test
+Creation of unit tests to test functionalities
 
 ### Meeting Minutes
 November 02 16:15 - 18:00
