@@ -82,3 +82,7 @@ Creation of user stories for sprint 4
 # Meeting 11 (November 09 16:15 - 18:00)
 ## Attendees: All members were present
 Demo for sprint 3
+
+Discussed new features to add for Sprint 4
+
+Work on GitHub to rework display of meeting minutes
