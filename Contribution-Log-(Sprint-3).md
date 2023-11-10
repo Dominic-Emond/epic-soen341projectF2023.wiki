@@ -93,7 +93,7 @@ Database end aspect that allows homebuyers to view brokers and their respective 
 
 Database aspect that saves offers from homebuyers (1 Hour)
 
-### Unit Test
+### Unit Test (1 Hour)
 Creation of unit tests to test functionalities
 
 ### Meeting Minutes
