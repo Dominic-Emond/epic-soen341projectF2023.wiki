@@ -49,15 +49,24 @@ Ayoub created API using FastAPI
 ## Attendees: All members were present
 Made sure everyone was on track 
 
-Creation of User stories for Sprint 2
+Creation of User stories for Sprint 3
+1. As a homebuyer, I want to be able to search for brokers to see what real estate listings they are representing.
+2. As a homebuyer, I want to be able to submit an offer to a broker to be able to buy property.
+3. As a broker, I want to be able to view, accept, and reject offers that are given by homebuyers in order to sell property listings.
+
+Composition of features to be done for each person (can be viewed in "Plan for Sprint 3")
 
 # Meeting 7 (October 23 19:45 - 22:00)
 ## Attendees: Ayoub, Pouya, Dom
 Discussed how to integrate backend API with Database
 
+Had an issue where the API could not connect to the database
+
 # Meeting 8 (October 26 16:15 - 18:00)
 ## Attendees: All members were present
 Discussed how to integrate front end with database
+
+Needed to figure out how to store the values that were inputted into the website (username, password, and email)
 
 # Meeting 9 (October 28 19:00 - 20:00)
 ## Attendees: Asim, Luca, Steven
@@ -66,6 +75,9 @@ Discussed how to integrate front end with database
 # Meeting 10 (November 02 16:15 - 18:00)
 ## Attendees: All members were present
 Creation of user stories for sprint 4
+
+1. As a homebuyer, I want to be able to calculate the mortgage payment of a property to be able to know if I can afford it.
+2. As a homebuyer, I want to be able to query property listings based on location to find properties in my desired area
 
 # Meeting 11 (November 09 16:15 - 18:00)
 ## Attendees: All members were present
