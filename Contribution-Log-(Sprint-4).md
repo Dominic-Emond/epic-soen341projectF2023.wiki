@@ -1,4 +1,4 @@
-# Detailed log of each member's contribution for Sprint 3:
+# Detailed log of each member's contribution for Sprint 4:
 ## Gianluca Girardi
 
 
